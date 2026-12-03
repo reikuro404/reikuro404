@@ -1,37 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0a0a0a"/>
-      <stop offset="0.55" stop-color="#120404"/>
-      <stop offset="1" stop-color="#1a0505"/>
-    </linearGradient>
-    <linearGradient id="red" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#ff2e2e"/>
-      <stop offset="1" stop-color="#dc2626"/>
-    </linearGradient>
-  </defs>
-  <rect width="1200" height="320" fill="url(#bg)"/>
-  <!-- grid dots -->
-  <g fill="#ffffff" opacity="0.08">
-    <circle cx="60" cy="40" r="3"/><circle cx="120" cy="40" r="3"/><circle cx="180" cy="40" r="3"/><circle cx="240" cy="40" r="3"/><circle cx="300" cy="40" r="3"/><circle cx="360" cy="40" r="3"/><circle cx="420" cy="40" r="3"/><circle cx="480" cy="40" r="3"/><circle cx="540" cy="40" r="3"/><circle cx="600" cy="40" r="3"/><circle cx="660" cy="40" r="3"/><circle cx="720" cy="40" r="3"/><circle cx="780" cy="40" r="3"/><circle cx="840" cy="40" r="3"/><circle cx="900" cy="40" r="3"/><circle cx="960" cy="40" r="3"/><circle cx="1020" cy="40" r="3"/><circle cx="1080" cy="40" r="3"/><circle cx="1140" cy="40" r="3"/>
-    <circle cx="60" cy="280" r="3"/><circle cx="120" cy="280" r="3"/><circle cx="180" cy="280" r="3"/><circle cx="240" cy="280" r="3"/><circle cx="300" cy="280" r="3"/><circle cx="360" cy="280" r="3"/><circle cx="420" cy="280" r="3"/><circle cx="480" cy="280" r="3"/><circle cx="540" cy="280" r="3"/><circle cx="600" cy="280" r="3"/><circle cx="660" cy="280" r="3"/><circle cx="720" cy="280" r="3"/><circle cx="780" cy="280" r="3"/><circle cx="840" cy="280" r="3"/><circle cx="900" cy="280" r="3"/><circle cx="960" cy="280" r="3"/><circle cx="1020" cy="280" r="3"/><circle cx="1080" cy="280" r="3"/><circle cx="1140" cy="280" r="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
+  <rect width="1200" height="360" fill="#050505"/>
+  <rect x="0" y="0" width="1200" height="4" fill="#E5484D"/>
+  <rect x="0" y="356" width="1200" height="4" fill="#E5484D"/>
+  <!-- red cloud mark, right side : the cloud from the hoodie -->
+  <g transform="translate(880,60)">
+    <g fill="#E5484D" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">
+      <circle cx="60" cy="110" r="52"/>
+      <circle cx="130" cy="70" r="62"/>
+      <circle cx="210" cy="95" r="55"/>
+      <circle cx="150" cy="130" r="70"/>
+      <circle cx="95" cy="150" r="45"/>
+      <circle cx="205" cy="155" r="48"/>
+    </g>
+    <path d="M150 118 q18 -14 34 2 q16 14 2 30 q-16 16 -34 2 q-16 -14 -2 -34z" fill="#050505" opacity="0.55"/>
   </g>
-  <!-- diagonal red bars, right side -->
-  <polygon points="980,0 1080,0 880,320 780,320" fill="#dc2626" opacity="0.9"/>
-  <polygon points="1090,0 1140,0 940,320 890,320" fill="#ff2e2e" opacity="0.55"/>
-  <polygon points="1150,0 1200,0 1000,320 950,320" fill="#ffd60a" opacity="0.9"/>
-  <!-- hexagon outline -->
-  <polygon points="1020,90 1065,115 1065,165 1020,190 975,165 975,115" fill="none" stroke="#ffffff" stroke-width="3" opacity="0.85"/>
-  <polygon points="1020,120 1045,135 1045,165 1020,180 995,165 995,135" fill="#ff2e2e"/>
-  <!-- triangles, left -->
-  <polygon points="40,240 90,240 65,195" fill="#dc2626"/>
-  <polygon points="110,260 140,260 125,230" fill="#ffd60a"/>
-  <polygon points="40,90 70,90 55,60" fill="none" stroke="#ff2e2e" stroke-width="3"/>
-  <!-- red bar under title -->
-  <rect x="80" y="225" width="120" height="8" fill="url(#red)"/>
-  <rect x="210" y="225" width="24" height="8" fill="#ffd60a"/>
-  <!-- text -->
-  <text x="80" y="110" font-family="Arial Black, Arial, sans-serif" font-size="84" font-weight="900" letter-spacing="2" fill="#ffffff">REIKURO<tspan fill="#ff2e2e">404</tspan></text>
-  <text x="82" y="165" font-family="Courier New, monospace" font-size="26" letter-spacing="6" fill="#ffd60a">DEVELOPER &#183; DESIGNER</text>
-  <text x="82" y="205" font-family="Arial, sans-serif" font-size="20" letter-spacing="2" fill="#bbbbbb">Design it. Build it. Ship it.</text>
+  <!-- text, left -->
+  <text x="80" y="150" font-family="Arial Black, Arial, Helvetica, sans-serif" font-size="92" font-weight="900" letter-spacing="1" fill="#ffffff">REIKURO<tspan fill="#E5484D">404</tspan></text>
+  <rect x="82" y="180" width="180" height="6" fill="#E5484D"/>
+  <rect x="272" y="180" width="36" height="6" fill="#F2B705"/>
+  <text x="82" y="235" font-family="Courier New, monospace" font-size="28" letter-spacing="8" fill="#F2B705">DEVELOPER &#183; DESIGNER</text>
+  <text x="82" y="285" font-family="Arial, Helvetica, sans-serif" font-size="24" letter-spacing="2" fill="#9ca3af">Design it. Build it. Ship it.</text>
 </svg>
